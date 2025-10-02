@@ -1,0 +1,112 @@
+  
+* {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+}
+nav a.btn-header {
+    background-color: #ff9800;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+    margin-top: 50px;
+    margin-left: 10px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav a.btn-header:hover {
+    background-color: #e68900;
+}
+
+
+  body {
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+        background: #f5f5f5;
+        color: #333;
+}
+
+header {
+        background-color: #4CAF50;
+        color: white;
+        padding: 20px;
+        text-align: center;
+}
+
+header h1 {
+        font-size: 2.5rem;
+}
+
+nav {
+        margin-top: 10px;
+}
+
+nav a {
+        color: white;
+        margin: 0 15px;
+        text-decoration: none;
+        font-weight: bold;
+}
+
+nav a:hover {
+        text-decoration: underline;
+}
+
+main {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 50px 20px;
+        background: url('https://images.unsplash.com/photo-1581091870623-6a36b2c7f19e?auto=format&fit=crop&w=1470&q=80') no-repeat center center/cover;
+        color: white;
+}
+
+main h2 {
+        font-size: 2rem;
+        margin-bottom: 20px;
+        text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+}
+
+main p {
+        font-size: 1.2rem;
+        margin-bottom: 30px;
+        text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+}
+
+.btn {
+        padding: 15px 30px;
+        background-color: #ff9800;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        font-size: 1rem;
+        cursor: pointer;
+        text-decoration: none;
+}
+
+.btn:hover {
+        background-color: #e68900;
+}
+
+footer {
+        background-color: #333;
+        color: white;
+        text-align: center;
+        padding: 15px;
+}
+
+footer a {
+        color: #ff9800;
+        text-decoration: none;
+}
+
+footer a:hover {
+        text-decoration: underline;
+}
+    
