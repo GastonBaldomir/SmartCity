@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perfil - SmartCity</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background: #2a7ae4;
+      color: #fff;
+      padding: 15px 30px;
+    }
+
+    .header-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 { font-size: 1.5rem; margin: 0; }
+
+    nav { display:flex; align-items:center; }
+
+    .nav-links a {
+      color: #fff;
+      text-decoration: none;
+      margin-right: 18px;
+      font-weight: bold;
+    }
+
+    .nav-links a:hover { text-decoration: underline; }
+
+    .nav-buttons a {
+      background: #fff;
+      color: #2a7ae4;
+      padding: 6px 12px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-left: 10px;
+      transition: background 0.2s;
+    }
+
+    .nav-buttons a:hover { background: #e6e6e6; }
+
+
+    .container {
+      max-width: 700px;
+      margin: 30px auto;
+      background: #fff;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .perfil-header {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      border-bottom: 2px solid #eee;
+      padding-bottom: 15px;
+      margin-bottom: 20px;
+    }
+
+    .perfil-header img {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      border: 3px solid #2a7ae4;
+    }
+
+    .perfil-info h2 {
+      margin: 0;
+      font-size: 1.5rem;
+    }
+
+    .perfil-info p {
+      margin: 5px 0;
+      font-weight: bold;
+    }
+
+    .progress {
+      background: #eee;
+      border-radius: 20px;
+      height: 15px;
+      overflow: hidden;
+      margin-top: 8px;
+      width: 100%;
+    }
+
+    .progress-bar {
+      height: 100%;
+      background: #2a7ae4;
+      width: 65%; /* Simula progreso (p.ej. 65%) */
+    }
+
+    h3 {
+      margin-top: 25px;
+      color: #2a7ae4;
+      border-left: 4px solid #2a7ae4;
+      padding-left: 10px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin-top: 10px;
+    }
+
+    ul li {
+      background: #f4f6f9;
+      padding: 10px 15px;
+      border-radius: 8px;
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .badge {
+      background: #2a7ae4;
+      color: white;
+      padding: 5px 10px;
+      border-radius: 8px;
+      font-size: 0.8rem;
+      font-weight: bold;
+    }
+
+    .boton {
+      display: inline-block;
+      background: #2a7ae4;
+      color: #fff;
+      padding: 10px 18px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+      margin-top: 20px;
+    }
+
+    .boton:hover {
+      background: #185fc4;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+ <header>
+    <div class="header-container">
+      <h1>SMART CITY</h1>
+      <nav>
+        <div class="nav-links">
+          <a href="index.html">Inicio</a>
+          <a href="cursos.html">Cursos</a>
+          <a href="nosotros.html">Nosotros</a>
+          <a href="contacto.html">Contacto</a>
+        </div>
+        
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="perfil-header">
+      <img src="img/mifotoedit.png" alt="Foto de perfil" />
+      <div class="perfil-info">
+        <h2>Gastón Baldomir</h2>
+        <p>Nivel: <span style="color:#2a7ae4;">Colaborador</span></p>
+        <p>Puntos: 320 XP</p>
+
+        <div class="progress">
+          <div class="progress-bar"></div>
+        </div>
+      </div>
+    </div>
+
+    <h3>🏆 Cursos Completados</h3>
+    <ul>
+      <li>Introducción a React <span class="badge">+50 XP</span></li>
+      <li>Fundamentos de HTML y CSS <span class="badge">+50 XP</span></li>
+      <li>JavaScript para principiantes <span class="badge">+50 XP</span></li>
+    </ul>
+
+    <h3>🎖 Recompensas obtenidas</h3>
+    <ul>
+      <li>Medalla "Primer curso completado"</li>
+      <li>Insignia "Colaborador activo"</li>
+    </ul>
+    <a href="#" class="boton">➕ Subir un nuevo curso</a>
+  </div>
+  
+  <footer>
+    Proyecto SmartCity © 2025 - Plataforma educativa comunitaria
+  </footer>
+</body>
+</html>

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alta de Curso - Smart City</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Arial', sans-serif;
+      background-color: #0d1b2a;
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background-color: #1b263b;
+      color: #fff;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 { margin: 0; }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover { color: #2a7ae4; }
+
+    .btn-header {
+      background-color: #2a7ae4;
+      color: #fff;
+      padding: 8px 14px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background-color 0.3s;
+    }
+
+    .btn-header:hover { background-color: #1a5ac9; }
+
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .curso-box {
+      background: #1b263b;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+      max-width: 500px;
+      width: 100%;
+    }
+
+    h2 { color: #2a7ae4; }
+
+    .nivel-info {
+      background-color: #2a2f47;
+      padding: 20px;
+      border-radius: 10px;
+      margin: 25px 0;
+    }
+
+    .nivel-info p {
+      margin: 8px 0;
+      font-size: 18px;
+    }
+
+    .resultado {
+      font-weight: bold;
+      margin-top: 15px;
+      color: #4caf50;
+    }
+
+    .botones {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 25px;
+    }
+
+    .botones a, .botones button {
+      text-decoration: none;
+      background-color: #2a7ae4;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: background-color 0.3s;
+    }
+
+    .botones a:hover, .botones button:hover {
+      background-color: #1a5ac9;
+    }
+
+    /* Estilo para el botón animado */
+    .btn-confirmado {
+      background-color: #4caf50 !important;
+      position: relative;
+      overflow: hidden;
+      transition: background 0.4s ease;
+    }
+
+    .checkmark {
+      display: inline-block;
+      font-size: 1.2rem;
+      margin-left: 6px;
+      animation: fadeIn 0.5s ease forwards;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.5); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+  </style>
+</head>
+<body>
+  <header>
+    <h1>SMART CITY</h1>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="cursos.html">Cursos</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="contacto.html">Contacto</a>
+      <div>
+        <a href="registro.html" class="btn-header">Registrarse</a>
+        <a href="login.html" class="btn-header">Iniciar Sesión</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="curso-box">
+      <h2>Alta de Curso</h2>
+      <p>Estás por inscribirte en el curso:</p>
+      <h3>"Introducción a la Programación Web"</h3>
+
+      <div class="nivel-info">
+        <p><strong>Nivel necesario:</strong> Intermedio</p>
+        <p><strong>Tu nivel actual:</strong> Intermedio</p>
+        <p class="resultado">✅ Cumplís con los requisitos. Podés inscribirte en este curso.</p>
+      </div>
+
+      <div class="botones">
+        <a href="cursos.html">Volver a Cursos</a>
+        <button id="confirmarBtn">Confirmar Inscripción</button>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    const boton = document.getElementById("confirmarBtn");
+
+    boton.addEventListener("click", () => {
+      boton.classList.add("btn-confirmado");
+      boton.innerHTML = '¡Inscripción Confirmada! <span class="checkmark">✔</span>';
+      boton.disabled = true; // Desactiva el botón luego de confirmar
+    });
+  </script>
+</body>
+</html>

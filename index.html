@@ -1,35 +1,154 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Plataforma de Cursos</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio - Smart City</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+      color: #333;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background: #2a7ae4;
+      color: #fff;
+      padding: 15px 30px;
+    }
+
+    .header-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 { font-size: 1.5rem; margin: 0; }
+
+    nav { display:flex; align-items:center; }
+
+    .nav-links a {
+      color: #fff;
+      text-decoration: none;
+      margin-right: 18px;
+      font-weight: bold;
+    }
+
+    .nav-links a:hover { text-decoration: underline; }
+
+    .nav-buttons a {
+      background: #fff;
+      color: #2a7ae4;
+      padding: 6px 12px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-left: 10px;
+      transition: background 0.2s;
+    }
+
+    .nav-buttons a:hover { background: #e6e6e6; }
+
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 60px 20px;
+      color: #fff;
+      background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("img/fonde.jpg");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+
+    main h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    main p {
+      max-width: 600px;
+      margin-bottom: 30px;
+      font-size: 1.1rem;
+      line-height: 1.5;
+    }
+
+    .btn {
+      background: #fff;
+      color: #2a7ae4;
+      padding: 12px 25px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .btn:hover {
+      background: #2a7ae4;
+      color: #fff;
+    }
+
+    footer {
+      background: #2a7ae4;
+      color: #fff;
+      text-align: center;
+      padding: 15px 20px;
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      color: #fff;
+      text-decoration: underline;
+      margin: 0 5px;
+    }
+
+    @media (max-width: 520px) {
+      .header-container { flex-direction: column; gap: 10px; align-items: flex-start; }
+      .nav-links a { margin-right: 12px; }
+      main h2 { font-size: 1.5rem; }
+      main p { font-size: 1rem; }
+    }
+  </style>
 </head>
 <body>
-   <header>
-    <h1>SMART CITY</h1>
-    <nav>
-        <a href="index.html">Inicio</a>
-        <a href="cursos.html">Cursos</a>
-        <a href="nosotros.html">Nosotros</a>
-        <a href="contacto.html">Contacto</a>
-        <a href="registro.html" class="btn-header">Registrarse</a>
-        <a href="login.html" class="btn-header">Iniciar Sesión</a>
-    
-    </nav>
-</header>
 
-    <main>
-        <h2>Aprende nuevas habilidades desde casa</h2>
-        <p>Explora nuestros cursos en línea y mejora tus conocimientos con profesionales de todo el mundo.</p>
-        <a href="cursos.html" class="btn">Ver Cursos</a>
-    </main>
+  <header>
+    <div class="header-container">
+      <h1>SMART CITY</h1>
+      <nav>
+        <div class="nav-links">
+          <a href="index.html">Inicio</a>
+          <a href="cursos.html">Cursos</a>
+          <a href="nosotros.html">Nosotros</a>
+          <a href="contacto.html">Contacto</a>
+        </div>
+        <div class="nav-buttons">
+          <a href="registro.html" class="btn-header">Registrarse</a>
+          <a href="login.html" class="btn-header">Iniciar Sesión</a>
+        </div>
+      </nav>
+    </div>
+  </header>
 
-    <footer>
-        &copy; 2025 Plataforma de Cursos. Todos los derechos reservados. 
-        <br>
-        <a href="#">Política de Privacidad</a> | <a href="#">Términos y Condiciones</a>
-    </footer>
+  <main>
+    <h2>Aprende nuevas habilidades desde casa</h2>
+    <p>Explora nuestros cursos en línea y mejora tus conocimientos con profesionales de todo el mundo.</p>
+    <a href="cursos.html" class="btn">Ver Cursos</a>
+  </main>
+
+  <footer>
+    &copy; 2025 Smart City - Todos los derechos reservados.
+    <br>
+    <a href="#">Política de Privacidad</a> | <a href="#">Términos y Condiciones</a>
+  </footer>
+
 </body>
 </html>

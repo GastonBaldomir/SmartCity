@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alta de Curso - Smart City</title>
+    <link rel="stylesheet" href="estilos.css">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #0d1b2a;
+            color: #fff;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #1b263b;
+            color: #fff;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #2a7ae4;
+        }
+
+        .btn-header {
+            background-color: #2a7ae4;
+            color: #fff;
+            padding: 8px 14px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        .btn-header:hover {
+            background-color: #1a5ac9;
+        }
+
+        main {
+            max-width: 600px;
+            margin: 60px auto;
+            background-color: #1b263b;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+            text-align: center;
+        }
+
+        h2 {
+            color: #2a7ae4;
+        }
+
+        .nivel-info {
+            background-color: #2a2f47;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 25px 0;
+        }
+
+        .nivel-info p {
+            margin: 8px 0;
+            font-size: 18px;
+        }
+
+        .resultado {
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        .aprobado {
+            color: #4caf50;
+        }
+
+        .rechazado {
+            color: #e53935;
+        }
+
+        .botones {
+            margin-top: 30px;
+        }
+
+        .botones a {
+            text-decoration: none;
+            color: white;
+            background-color: #2a7ae4;
+            padding: 10px 20px;
+            border-radius: 8px;
+            transition: background-color 0.3s;
+        }
+
+        .botones a:hover {
+            background-color: #1a5ac9;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>SMART CITY</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="cursos.html">Cursos</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="contacto.html">Contacto</a>
+            <div>
+                <a href="registro.html" class="btn-header">Registrarse</a>
+                <a href="login.html" class="btn-header">Iniciar Sesión</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Alta de Curso</h2>
+        <p>Estás por inscribirte en el curso:</p>
+        <h3>"Introducción a la Programación Web"</h3>
+
+        <div class="nivel-info">
+            <p><strong>Nivel necesario:</strong> Intermedio</p>
+            <p><strong>Tu nivel actual:</strong> Principiante</p>
+            <p class="resultado rechazado">❌ No cumplís con el nivel necesario para inscribirte en este curso.</p>
+            <p>Podes compartir tus conocimientos con la comunidad para subir al siguiente nivel desde tu perfil</p>
+        </div>
+
+        <div class="botones">
+            <a href="cursos.html">Volver a Cursos</a>
+        </div>
+    </main>
+</body>
+</html>

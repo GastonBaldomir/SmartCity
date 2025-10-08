@@ -1,167 +1,172 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contacto - Plataforma de Cursos</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: Arial, sans-serif;
-        }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nosotros</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+      color: #333;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      margin: 0;
+    }
 
-        body {
-            display: flex;
-            flex-direction: column;
-            min-height: 100vh;
-            background: #f5f5f5;
-            color: #333;
-        }
+    header {
+      background: #2a7ae4;
+      color: #fff;
+      padding: 15px 30px;
+    }
 
-        header {
-            background-color: #4CAF50;
-            color: white;
-            padding: 20px;
-            text-align: center;
-        }
+    .header-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
 
-        header h1 {
-            font-size: 2rem;
-        }
+    header h1 {
+      font-size: 1.5rem;
+      margin: 0;
+    }
 
-        nav {
-            margin-top: 10px;
-        }
+    nav {
+      display: flex;
+      align-items: center;
+    }
 
-        nav a {
-            color: white;
-            margin: 0 15px;
-            text-decoration: none;
-            font-weight: bold;
-        }
+    .nav-links a {
+      color: #fff;
+      text-decoration: none;
+      margin-right: 18px;
+      font-weight: bold;
+    }
 
-        nav a:hover {
-            text-decoration: underline;
-        }
+    .nav-links a:hover {
+      text-decoration: underline;
+    }
 
-        nav a.btn-header {
-            background-color: #ff9800;
-            color: white;
-            padding: 8px 15px;
-            border-radius: 5px;
-            margin-left: 10px;
-            font-weight: bold;
-            text-decoration: none;
-        }
+    .nav-buttons a {
+      background: #fff;
+      color: #2a7ae4;
+      padding: 6px 12px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-left: 10px;
+      transition: background 0.2s;
+    }
 
-        nav a.btn-header:hover {
-            background-color: #e68900;
-        }
+    .nav-buttons a:hover {
+      background: #e6e6e6;
+    }
 
-        main {
-            flex: 1;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            padding: 50px 20px;
-        }
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px 20px;
+       color: #fcfcfc;
+      background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("img/fonde2.jpg");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
 
-        .about-box {
-            background: white;
-            padding: 40px;
-            border-radius: 10px;
-            box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
-            max-width: 800px;
-            width: 100%;
-        }
+    main h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
 
-        .about-box h2 {
-            margin-bottom: 20px;
-            color: #4CAF50;
-            text-align: center;
-        }
+    main p {
+      max-width: 800px;
+      margin-bottom: 30px;
+      font-size: 1.1rem;
+      line-height: 1.5;
+    }
 
-        .about-box p {
-            margin-bottom: 15px;
-            font-size: 1.1rem;
-            line-height: 1.6;
-            text-align: justify;
-        }
+    .content {
+      background: #ffffff2c;
+      border-radius: 10px;
+      padding: 30px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: left;
+    }
 
-        .about-box h3 {
-            margin-top: 30px;
-            margin-bottom: 15px;
-            color: #333;
-        }
-
-        footer {
-            background-color: #333;
-            color: white;
-            text-align: center;
-            padding: 15px;
-        }
-
-        footer a {
-            color: #ff9800;
-            text-decoration: none;
-        }
-
-        footer a:hover {
-            text-decoration: underline;
-        }
-    </style>
-
+    .content p {
+      line-height: 1.6;
+      margin-bottom: 15px;
+    }
+    h3 {
+      color: #060b0ebd;
+      margin-bottom: 10px;
+      font-size: 1.5rem;
+    }
+    footer {
+      background: #2a7ae4;
+      color: #fff;
+      text-align: center;
+      padding: 10px;
+      margin-top: auto;
+    }
+  </style>
+</head>
 <body>
-    <header>
-    <h1>SMART CITY</h1>
-    <nav>
-        <a href="index.html">Inicio</a>
-        <a href="cursos.html">Cursos</a>
-        <a href="nosotros.html">Nosotros</a>
-        <a href="contacto.html">Contacto</a>
-        <a href="registro.html" class="btn-header">Registrarse</a>
-        <a href="login.html" class="btn-header">Iniciar Sesión</a>
-    
-    </nav>
-    </header>
-
-    <main>
-        <div class="about-box">
-            <h2>Sobre Nosotros</h2>
-            <p>
-                Nuestra plataforma de cursos nace con la misión de crear un espacio de aprendizaje accesible, 
-                colaborativo y en constante crecimiento. Creemos que el conocimiento debe compartirse y llegar a todas las personas, 
-                sin importar dónde estén.
-            </p>
-            <p>
-                Aquí encontrarás cursos en línea creados por la comunidad, para la comunidad. Cada usuario puede aportar 
-                su experiencia subiendo clases o cursos, y a su vez acceder a los materiales compartidos por otros. 
-                De esta manera, promovemos un intercambio justo y enriquecedor.
-            </p>
-
-            <h3>Quiénes Somos</h3>
-            <p>
-                Somos un grupo de entusiastas de la educación y la tecnología que busca acercar el aprendizaje a más personas. 
-                Nuestro equipo está conformado por docentes, estudiantes y profesionales de diferentes áreas que 
-                comparten una visión común: democratizar el acceso a la formación de calidad.
-            </p>
-
-            <h3>Nuestro Fin</h3>
-            <p>
-                El objetivo de esta plataforma es fomentar la construcción colectiva del conocimiento. 
-                Más que un sitio de cursos, es una comunidad donde cada aporte suma valor, 
-                generando un círculo de crecimiento mutuo. 
-                Creemos que aprendiendo juntos podemos llegar más lejos.
-            </p>
+  <header>
+    <div class="header-container">
+     <h1>SMART CITY</h1>
+      <nav>
+        <div class="nav-links">
+          <a href="index.html">Inicio</a>
+          <a href="cursos.html">Cursos</a>
+          <a href="nosotros.html">Nosotros</a>
+          <a href="contacto.html">Contacto</a>
         </div>
-    </main>
+        <div class="nav-buttons">
+          <a href="login.html">Iniciar sesión</a>
+          <a href="registro.html">Registrarse</a>
+        </div>
+      </nav>
+    </div>
+  </header>
 
-    <footer>
-        &copy; 2025 Plataforma de Cursos. Todos los derechos reservados. 
-        <br>
-        <a href="#">Política de Privacidad</a> | <a href="#">Términos y Condiciones</a>
-    </footer>
+  <main>
+    <h2>Sobre Nosotros</h2>
+    <div class="content">
+      <p>Somos un grupo de estudiantes de la carrera de Desarrollo de Software comprometidos con la innovación y el uso de la tecnología al servicio de la comunidad. Nuestro proyecto, SmartCity, tiene como objetivo crear una plataforma colaborativa donde las personas puedan compartir, aprender y enseñar conocimientos a través de cursos y clases desarrolladas por la propia comunidad.
+          SmartCity nace de la idea de construir un ecosistema de aprendizaje abierto, donde cada usuario pueda aportar valor al subir contenidos educativos y, a su vez, acceder a los aportes de otros miembros. Buscamos fomentar la cooperación, el intercambio de saberes y el crecimiento conjunto, utilizando herramientas digitales que acerquen la educación a todos.  
+          Nuestro propósito es demostrar cómo la tecnología puede ser una herramienta de transformación social, promoviendo la participación activa, la igualdad de oportunidades y el acceso libre al conocimiento.  
+      </p>      
+    </div>
+    <section class="" style="display: flex; gap: 10px; margin: 20px; background: #ffffff2c; padding: 35px; border-radius: 10px;">
+      <div>
+        <h3 class="">Nuestra Misión</h3>
+        <p>Brindar una plataforma colaborativa donde las personas puedan compartir y adquirir conocimientos de manera accesible, fomentando la educación digital y la innovación.</p>
+      </div>
+      <div>
+        <h3>Nuestra Visión</h3>
+        <p>Convertirnos en una comunidad referente en educación en línea, promoviendo el aprendizaje continuo y la conexión entre estudiantes y profesionales de distintas áreas.</p>
+      </div>
+    </section>
+    <section class="cta">
+  <h3>¿Querés formar parte de nuestra comunidad?</h3>
+  <p>Registrate hoy y comenzá a compartir tus conocimientos con el mundo.</p>
+
+  
+</section>
+
+
+</main>
+
+  <footer>
+    &copy; 2025 Smart City - Todos los derechos reservados.
+    <br>
+    <a href="#">Política de Privacidad</a> | <a href="#">Términos y Condiciones</a>
+  </footer>
 </body>
 </html>

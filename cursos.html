@@ -30,31 +30,43 @@
             color: #333;
         }
 
-        header {
-            background-color: #4CAF50;
-            color: white;
-            padding: 20px;
-            text-align: center;
-        }
+ header {
+      background: #2a7ae4;
+      color: #fff;
+      padding: 15px 30px;
+    }
 
-        header h1 {
-            font-size: 2.5rem;
-        }
+    .header-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
 
-        nav {
-            margin-top: 10px;
-        }
+    header h1 { font-size: 1.5rem; margin: 0; }
 
-        nav a {
-            color: white;
-            margin: 0 15px;
-            text-decoration: none;
-            font-weight: bold;
-        }
+    nav { display:flex; align-items:center; }
 
-        nav a:hover {
-            text-decoration: underline;
-        }
+    .nav-links a {
+      color: #fff;
+      text-decoration: none;
+      margin-right: 18px;
+      font-weight: bold;
+    }
+
+    .nav-links a:hover { text-decoration: underline; }
+
+    .nav-buttons a {
+      background: #fff;
+      color: #2a7ae4;
+      padding: 6px 12px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-left: 10px;
+      transition: background 0.2s;
+    }
+
+    .nav-buttons a:hover { background: #e6e6e6; }
     .divHeader {
       text-align: center;
       padding: 20px;
@@ -138,18 +150,35 @@
     .btn-anotar:hover {
       background: #1d7e33;
     }
+    .calificacion {
+  margin: 10px 0;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+
+.calificacion .puntaje {
+  font-weight: bold;
+  color: #2a7ae4;
+}
   </style>
 </head>
-<header>
+  <header>
+  <div class="header-container">
     <h1>SMART CITY</h1>
     <nav>
+      <div class="nav-links">
         <a href="index.html">Inicio</a>
         <a href="cursos.html">Cursos</a>
         <a href="nosotros.html">Nosotros</a>
         <a href="contacto.html">Contacto</a>
-        
+      </div>
+     
     </nav>
-</header>
+    </header>
 <body>
   <div class="divHeader">
     <h1>Lista de Cursos</h1>
@@ -163,56 +192,85 @@
   <div class="contenedor-cursos" id="lista-cursos">
     <!-- Curso 1 -->
     <div class="curso">
-      <img src="https://via.placeholder.com/400x200" alt="Curso 1">
+      <img src="img/descarga.png" alt="Curso 1">
       <h3>Introducción a la Programación</h3>
       <p>Aprendé las bases de la programación desde cero con ejemplos prácticos.</p>
+      <div class="calificacion">
+        <span>⭐ ⭐ ⭐ ⭐ ☆</span>
+      <span class="puntaje">4/5</span>
+      </div>
       <div class="acciones">
         <button class="btn-ver">Ver más</button>
-        <button class="btn-anotar">Anotarse</button>
+        <button onclick="location.href='alta.html'" class="btn-anotar">Anotarse</button>
       </div>
+      
     </div>
     <!-- Curso 2 -->
     <div class="curso">
-      <img src="https://via.placeholder.com/400x200" alt="Curso 2">
-      <h3>Fotografía Digital</h3>
-      <p>Descubrí las técnicas para sacar fotos increíbles con tu cámara o celular.</p>
-      <div class="acciones">
-        <button class="btn-ver">Ver más</button>
-        <button class="btn-anotar">Anotarse</button>
-      </div>
-    </div>
+  <img src="img/fotografia.jpeg" alt="Curso 2">
+  <h3>Fotografía Digital Para Principiantes</h3>
+  <p>Descubrí las técnicas para sacar fotos increíbles con tu cámara o celular.</p>
+  
+  <!-- Calificación del curso -->
+  <div class="calificacion">
+    <span>⭐ ⭐ ⭐ ⭐ ☆</span>
+    <span class="puntaje">4/5</span>
+  </div>
+
+  <div class="acciones">
+    <button class="btn-ver">Ver más</button>
+   <button onclick="location.href='alta-aprobada.html'" class="btn-anotar">Anotarse</button>
+  </div>
+</div>
+
     <!-- Curso 3 -->
     <div class="curso">
-      <img src="https://via.placeholder.com/400x200" alt="Curso 3">
+      <img src="img/images.jpeg" alt="Curso 3">
       <h3>Guitarra para Principiantes</h3>
       <p>Empezá a tocar tus primeras canciones con acordes básicos y práctica guiada.</p>
+      <div class="calificacion">
+        <span>⭐ ⭐ ⭐ ☆ ☆</span>
+      <span class="puntaje">3/5</span>
+      </div>
       <div class="acciones">
         <button class="btn-ver">Ver más</button>
-        <button class="btn-anotar">Anotarse</button>
+        <button onclick="location.href='alta.html'" class="btn-anotar">Anotarse</button>
       </div>
     </div>
     <!-- Curso 4 -->
     <div class="curso">
-      <img src="https://via.placeholder.com/400x200" alt="Curso 4">
+      <img src="img/marketing.jpeg" alt="Curso 4">
       <h3>Marketing en Redes Sociales</h3>
       <p>Aprendé estrategias simples para crecer y promocionar tu marca online.</p>
+      <div class="calificacion">
+        <span>⭐ ⭐ ⭐ ⭐ ☆</span>
+      <span class="puntaje">4/5</span>
+      </div>
       <div class="acciones">
         <button class="btn-ver">Ver más</button>
-        <button class="btn-anotar">Anotarse</button>
+        <button onclick="location.href='alta.html'" class="btn-anotar">Anotarse</button>
       </div>
     </div>
     <!-- Curso 5 -->
     <div class="curso">
-      <img src="https://via.placeholder.com/400x200" alt="Curso 5">
+      <img src="img/musica.jpeg" alt="Curso 5">
       <h3>Lenguaje Musical Nivel I</h3>
       <p>Aprendé a leer y escribir partituras de la mano de tu instrumento.</p>
+      <div class="calificacion">
+        <span>⭐ ⭐ ⭐ ☆ ☆</span>
+      <span class="puntaje">3/5</span>
+      </div>
       <div class="acciones">
         <button class="btn-ver">Ver más</button>
-        <button class="btn-anotar">Anotarse</button>
+        <button onclick="location.href='alta-aprobada.html'" class="btn-anotar">Anotarse</button>
       </div>
     </div>
   </div>
-
+<footer>
+    &copy; 2025 Smart City - Todos los derechos reservados.
+    <br>
+    <a href="#">Política de Privacidad</a> | <a href="#">Términos y Condiciones</a>
+  </footer>
   <script>
     const filtro = document.getElementById("filtro");
     const cursos = document.querySelectorAll(".curso");
@@ -226,8 +284,8 @@
     });
   </script>
 </body>
-</html>
+
 
   
-</body>
+
 </html>
