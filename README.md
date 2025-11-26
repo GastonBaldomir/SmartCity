@@ -84,7 +84,7 @@ Los cursos podrán recibir valoraciones (ej: 1 a 5 estrellas) y comentarios, lo 
 
 La implementación de la Plataforma Colaborativa de Cursos para la Participación Ciudadana se llevará a cabo mediante una estrategia progresiva y adaptable, orientada a garantizar la adopción real por parte de los ciudadanos y la sostenibilidad del proyecto a lo largo del tiempo.
 
-1. Planeamiento estratégico
+#### 1. Planeamiento estratégico
 
 Antes del desarrollo técnico, se realizará un análisis profundo del contexto local:
 
@@ -98,7 +98,7 @@ Consulta con actores clave: instituciones educativas, áreas de gobierno, asocia
 
 Este diagnóstico permitirá adaptar la plataforma a necesidades reales y no teóricas.
 
-2. Diseño centrado en el usuario (UX/UI)
+#### 2. Diseño centrado en el usuario (UX/UI)
 
 Se utilizará una metodología ágil basada en prototipos interactivos, pruebas con usuarios reales y diseño accesible:
 
@@ -108,7 +108,7 @@ Navegación intuitiva para personas con poca experiencia digital.
 
 Inclusión de accesibilidad (modo alto contraste, lectores de pantalla, subtítulos automáticos).
 
-3. Desarrollo tecnológico por fases
+#### 3. Desarrollo tecnológico por fases
 
 La plataforma se desarrollará en etapas para garantizar estabilidad y escalabilidad:
 
@@ -132,43 +132,43 @@ Foros, espacios colaborativos, mensajería entre usuarios, grupos temáticos.
 
 Implementación progresiva de:
 
-Recomendaciones personalizadas
+-Recomendaciones personalizadas
 
-Detección de contenido inapropiado
+-Detección de contenido inapropiado
 
-Asistentes automáticos para aprender y crear cursos
+-Asistentes automáticos para aprender y crear cursos
 
-4. Fase piloto
+#### 4. Fase piloto
 
 Se realizará una prueba inicial con un grupo reducido:
 
-Estudiantes
+-Estudiantes
 
-Docentes
+-Docentes
 
-Organizaciones barriales
+-Organizaciones barriales
 
-Adultos mayores
+-Adultos mayores
 
 El objetivo es evaluar el uso real, detectar dificultades, mejorar la UX y preparar el lanzamiento público.
 
-5. Lanzamiento y comunidad
+#### 5. Lanzamiento y comunidad
 
 La difusión incluirá:
 
-Charlas presenciales en centros comunitarios
+-Charlas presenciales en centros comunitarios
 
-Campañas en redes sociales
+-Campañas en redes sociales
 
-Contenidos promocionales creados por creadores locales
+-Contenidos promocionales creados por creadores locales
 
-Involucramiento de instituciones que aporten cursos iniciales “semilla”
+-Involucramiento de instituciones que aporten cursos iniciales “semilla”
 
-6. Mantenimiento y mejora continua
+####6. Mantenimiento y mejora continua
 
 El proyecto contempla actualizaciones periódicas, soporte técnico, evaluación de métricas de uso y ampliación de funcionalidades según la demanda de la comunidad.
 
-🌱 ¿Cómo surgió la idea?
+#### 🌱 ¿Cómo surgió la idea?
 
 La idea nace de observar tres fenómenos presentes en las ciudades actuales:
 
